@@ -1,0 +1,1 @@
+To craft new hearts or the revive beacon, you can use these two recipes.
