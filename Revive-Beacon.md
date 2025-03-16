@@ -16,3 +16,5 @@ Like regular beacons, the revive beacon also requires a max size beacon, as show
     <img src="https://github.com/unitx/addon-media/blob/main/lifesteal/full_beacon.png" style="display: block;" />
   </figure>
 </div>
+
+[![Video Title](https://img.youtube.com/vi/TzeGu_bS9Yo/0.jpg)](https://www.youtube.com/watch?v=TzeGu_bS9Yo)
