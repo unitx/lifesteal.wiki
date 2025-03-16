@@ -82,3 +82,4 @@ If you enable "random respawn hearts" this is the low range of hearts to randomi
 
 
 # Unbaning/Reviving
+These are simple forms that open the revive/unban GUI, which are found in the revive beacon. A simple way for admins to change and bring back players, with a few extra aspects. 
