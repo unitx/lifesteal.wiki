@@ -1,4 +1,4 @@
-### Default recipe:
+### Default recipe
 By default, the game has a built-in recipe, which exists in the crafting table, as shown below.
 
 <div style="text-align: center;">
@@ -11,14 +11,14 @@ By default, the game has a built-in recipe, which exists in the crafting table, 
   </figure>
 </div>
 
-### Custom floor crafting recipe:
+### Custom floor crafting recipe
 Since coding your own recipes is complex, this add-on also offers a way to create your own recipes, which then can be used in-game by dropping your items into a pile as shown in the video.
 
 [![Video Title](https://img.youtube.com/vi/DpNwKEwoKx8/0.jpg)](https://www.youtube.com/watch?v=DpNwKEwoKx8)
 
 To learn how to create these custom recipes, visit [link].
 
-### Code your own recipe:
+### Code your own recipe
 If the last options do not work for you, the last option is to edit the addons code to make your own recipe by following these steps.
 1. Navigate into the addon file and rename the file extension from .mcaddon to .zip
 2. Uncompress the file
