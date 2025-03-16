@@ -34,35 +34,50 @@ This is just a quick way to change the `/gamerule naturalregeneration` gamerule 
 # Extra settings
 This is where any requested feature, or less primary features exist, along with just generally fun to play with settings. 
 
-**Enable random starting hearts** If you want a more random experience, this toggle makes "starting hearts" random.
+### Enable random starting hearts
+If you want a more random experience, this toggle makes "starting hearts" random.
 
-**Max starting hearts** If you enable "random starting hearts" this is the high range of hearts to randomize between.
+###Max starting hearts
+If you enable "random starting hearts" this is the high range of hearts to randomize between.
 
-**Min starting hearts** If you enable "random starting hearts" this is the low range of hearts to randomize between.
+### Min starting hearts
+If you enable "random starting hearts" this is the low range of hearts to randomize between.
 
-**Lightning strike after final life** I better indicate when a player has been eliminated from the game; this will summon a lightning bolt 3 blocks above the player(to not destroy items) once they lose their final life.
+### Lightning strike after final life
+I better indicate when a player has been eliminated from the game; this will summon a lightning bolt 3 blocks above the player(to not destroy items) once they lose their final life.
 
-**Drop all hearts instead of receiving them** If you want hearts to be harder to obtain in a fight, this will drop hearts onto the floor instead of granting them to players.
+### Drop all hearts instead of receiving them
+If you want hearts to be harder to obtain in a fight, this will drop hearts onto the floor instead of granting them to players.
 
-**Enable lifesteal enchantment** If you dislike the lifesteal enchantment, you can disable its functionality. Note that enchment books and enchments will still exist in the game but will not work
+### Enable lifesteal enchantment
+If you dislike the lifesteal enchantment, you can disable its functionality. Note that enchment books and enchments will still exist in the game but will not work
 
-**Scale lifesteal enchantment by damage** If you want the lifesteal enchantment to be dynamic, this will scale the received health by the amount of damage dealt, making harder hitting attacks heal more.
+### Scale lifesteal enchantment by damage
+If you want the lifesteal enchantment to be dynamic, this will scale the received health by the amount of damage dealt, making harder hitting attacks heal more.
 
-**Lifesteal enchantment chance** This determines the chance that the enchantment activates on any hit.
+### Lifesteal enchantment chance
+This determines the chance that the enchantment activates on any hit.
 
-**Hearts per lifesteal level** This determines how much health is received per level of the lifesteal enchantment. Note that if "Scale lifesteal enchantment by damage" is enabled, this value gets scaled by the damage.
+### Hearts per lifesteal level
+This determines how much health is received per level of the lifesteal enchantment. Note that if "Scale lifesteal enchantment by damage" is enabled, this value gets scaled by the damage.
 
-**Chance of hearts dropping/transferring hearts on death** This can be changed if you wouldn't like hearts to drop/transfer to other players when someone dies. Note that the killed player will still lose hearts like normal. 
+### Chance of hearts dropping/transferring hearts on death
+This can be changed if you wouldn't like hearts to drop/transfer to other players when someone dies. Note that the killed player will still lose hearts like normal. 
 
-**Campfire regneration** This will give the player a low level of regeneration whenever a player is within 3 blocks of a campfire. 
+### Campfire regneration 
+This will give the player a low level of regeneration whenever a player is within 3 blocks of a campfire. 
 
-**Hearty apple drop chance** This is the chance that a heart apple breaks when oak or dark oak leaves are broken.
+### Hearty apple drop chance
+This is the chance that a heart apple breaks when oak or dark oak leaves are broken.
 
-**Enable random respawn hearts** If you want a more random experience, this toggle makes "respawn hearts" random.
+### Enable random respawn hearts
+If you want a more random experience, this toggle makes "respawn hearts" random.
 
-**Max respawn hearts** If you enable "random respawn hearts" this is the high range of hearts to randomize between.
+### Max respawn hearts
+If you enable "random respawn hearts" this is the high range of hearts to randomize between.
 
-**Min respawn hearts** If you enable "random respawn hearts" this is the low range of hearts to randomize between.
+### Min respawn hearts
+If you enable "random respawn hearts" this is the low range of hearts to randomize between.
 # Custom recipes
 
 
