@@ -2,6 +2,12 @@ This item introduces a way to get the health boost effect in game; by eating one
 
 <div style="text-align: center;">
   <figure style="display: inline-block; text-align: center;">
+    <img src="https://github.com/unitx/addon-media/blob/main/lifesteal/gif/heart_apple.gif" width="150" height="150" />
+  </figure>
+</div>
+
+<div style="text-align: center;">
+  <figure style="display: inline-block; text-align: center;">
     <img src="https://github.com/unitx/addon-media/blob/main/lifesteal/hear_apple.png" width="150" height="150" />
   </figure>
 </div>
