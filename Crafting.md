@@ -14,7 +14,11 @@ By default, the game has a built-in recipe, which exists in the crafting table, 
 ### Custom floor crafting recipe
 Since coding your own recipes is complex, this add-on also offers a way to create your own recipes, which then can be used in-game by dropping your items into a pile as shown in the video.
 
-[![Video Title](https://img.youtube.com/vi/DpNwKEwoKx8/0.jpg)](https://www.youtube.com/watch?v=DpNwKEwoKx8)
+<div style="text-align: center;">
+  <figure style="display: inline-block; text-align: center; margin-right: 10px;">
+    <img src="https://github.com/unitx/addon-media/blob/main/lifesteal/gif/floor_crafting.gif" style="display: block;" />
+  </figure>
+</div>
 
 To learn how to create these custom recipes, visit [link].
 
