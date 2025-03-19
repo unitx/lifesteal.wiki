@@ -1,4 +1,4 @@
-The revive beacon is a way to revive or unban fallen players, following principles close to the regular beacon, using the system of souls. On a player's final life, they drop a special item, the revive bottle, which is the item used to make the revive beacon and is the item required to revive a player.
+The revive beacon is a way to revive fallen players, requiring soul bottles to craft the beacon and bring back players. The soul item is dropped on a player's final life.
 
 <div style="text-align: center;">
   <figure style="display: inline-block; text-align: center;">
@@ -9,7 +9,7 @@ The revive beacon is a way to revive or unban fallen players, following principl
   </figure>
 </div>
 
-Like regular beacons, the revive beacon also requires a max size beacon, as shown below. But once these conditions are met, the beacon will open a gui allowing you to bring back a fallen player.
+The revive beacon functions quite similar to a regular beacon, with the exception that stained glass does not change the color of the beams, and for the beam to activate it requires a max level beacon base; 4 levels of iron, gold, emerald, diamond, or netherite blocks to activate the beacon. As always these can be changed in the settings.
 
 <div style="text-align: center;">
   <figure style="display: inline-block; text-align: center; margin-right: 10px;">
@@ -17,4 +17,10 @@ Like regular beacons, the revive beacon also requires a max size beacon, as show
   </figure>
 </div>
 
-[![Video Title](https://img.youtube.com/vi/TzeGu_bS9Yo/0.jpg)](https://www.youtube.com/watch?v=TzeGu_bS9Yo)
+Once made, and you have a soul bottle in your inventory, the beacon will open a GUI, allowing you to bring back one fallen player.
+
+<div style="text-align: center;">
+  <figure style="display: inline-block; text-align: center; margin-right: 10px;">
+    <img src="https://github.com/unitx/addon-media/blob/main/lifesteal/gif/beacon.gif" style="display: block;" />
+  </figure>
+</div>
