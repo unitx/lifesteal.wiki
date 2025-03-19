@@ -20,7 +20,7 @@ Since coding your own recipes is complex, this add-on also offers a way to creat
   </figure>
 </div>
 
-To learn how to create these custom recipes, visit [link].
+To learn how to create these custom recipes, visit [Custom recipes](https://github.com/unitx/lifesteal/wiki/Settings#custom-recipes).
 
 ### Code your own recipe
 If the last options do not work for you, the last option is to edit the addons code to make your own recipe by following these steps.
