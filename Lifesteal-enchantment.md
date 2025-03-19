@@ -1,4 +1,4 @@
-An extra feature in this add-on is the lifesteal enchantment, which has a rare chance of being found in ancient cities. To apply the enchantment, drop it on top of an axe, and it will be applied. 
+An extra feature in this add-on is the lifesteal enchantment, which has 8.3% to spawn in an ancient city chest and a 22.5% chance of dropping from an ominous vault. To apply the enchantment, drop it on top of an axe, and it will be applied. 
 
 <div style="text-align: center;">
   <figure style="display: inline-block; text-align: center; margin-right: 10px;">
