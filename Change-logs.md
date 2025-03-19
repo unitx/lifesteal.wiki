@@ -13,7 +13,7 @@ Addon's code has been overalled to use newer addon mechanics and to reduce the a
 
 Updated player.json file to v1.21.62
 
-Revive Beacon now uses texture indirect textures to allow texture packs to change the obsidian and glass textures of the block. Revive beacon now produces correct sound effects. Revive beacon now produces a beacon beam matching the Vannila beacon beam. A new toggle has been added to disable these effects.
+Revive Beacon now uses an indirect texture to allow texture packs to change the obsidian and glass textures of the block. Revive beacon now produces correct sound effects. Revive beacon now produces a beacon beam matching the vannila beacon beam. A new toggle has been added to disable these effects in (main settings).
 
 Natural regenerating health game rule has been added to the (main settings).
 
@@ -33,6 +33,6 @@ The revive menu has been overalled making it easier to revive players, with extr
 
 A new item called the hearty apple has been added.
 
-A new scoreboard named "lifesteal:maxhealth" has been which tracks players max number of hearts for players who are making their own systems. 
+As requested a new scoreboard named "lifesteal:maxhealth" has been which tracks player's max number of hearts for players who are making their own systems. 
 
 Addon now has new promo art and a full wiki with gifs showing mechanics. 
