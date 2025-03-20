@@ -87,3 +87,6 @@ By default floor crafting recipes are disabled, but you can enable them by chang
 
 # Revive menu
 The revive beacon allows you to bring banned or spectator players back, this menu is for more admin control, allowing you to easily access the menu, with extra options to respawn players with a custom number of hearts and the dropdown menu shows if a player is banned or is a spectator.
+
+# Extra
+This addon adds a scoreboard called "lifesteal:maxhealth" which opens a few extra options for people who want to make their own systems allowing you to determine the size of player's health bar. 
