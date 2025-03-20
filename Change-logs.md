@@ -17,7 +17,7 @@ Then slide the resolution slider to (Port banned/spectator players from old syst
   </figure>
 </div>
 
-This will enable extra code in the addon which will port code from the old system to the new system.
+This will enable extra code in the addon which will port code from the old system to the new system, keeping your banned and spectator players if you used a previous version of this pack. Note the settings will still be reset.
 
 ## Required experiments/files
 lifesteal v2.15 (experiments: none)
