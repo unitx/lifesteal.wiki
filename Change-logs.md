@@ -3,10 +3,12 @@
 ## GAME BREAKING
 The addon core systems were remade for various reasons, with the change all settings will be reset to their defaults, and banned/spectator player data will be lost!
 
-## Required experiments 
-lifesteal v2.15 (none)
+## Required experiments/files
+lifesteal v2.15 (experiments: none)
 
-lifesteal withdraw command v2.15 (BETA-apis)
+lifesteal withdraw command v2.15 (experiments: BETA-apis)
+
+lifesteal v2.15 (file: player.json)
 
 ## Changelog
 Addon's code has been overalled to use newer addon mechanics and to reduce the amount of work needed to add new features.
