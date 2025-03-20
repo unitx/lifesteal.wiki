@@ -1,4 +1,4 @@
-The basic concept of lifesteal is that hearts depend on how many kills/deaths you have gotten. Every time you die you will lose a heart.
+The basic concept of lifesteal is that hearts depend on how many kills or deaths you have gotten. Every time you die, you will lose a heart.
 
 <div style="text-align: center;">
   <figure style="display: inline-block; text-align: center; margin-right: 10px;">
@@ -6,7 +6,7 @@ The basic concept of lifesteal is that hearts depend on how many kills/deaths yo
   </figure>
 </div>
 
-And on every kill, another player you will gain a heart.
+And on every kill, another player will gain a heart.
 
 <div style="text-align: center;">
   <figure style="display: inline-block; text-align: center; margin-right: 10px;">
