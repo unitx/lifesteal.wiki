@@ -1,7 +1,23 @@
 # v2.15
 
 ## GAME BREAKING
-The addon core systems were remade for various reasons, with the change all settings will be reset to their defaults, and banned/spectator player data will be lost!
+The addon core systems were remade for various reasons, with the change all settings will be reset to their defaults, and banned/spectator player data will be lost! As a fix when you apply the pack click settings.
+
+<div style="text-align: center;">
+  <figure style="display: inline-block; text-align: center; margin-right: 10px;">
+    <img src="https://github.com/unitx/addon-media/blob/main/lifesteal/apply_pack.png" style="display:  width="150" height="150" />
+  </figure>
+</div>
+
+Then slide the resolution slider to (Port banned/spectator players from old system to new system).
+
+<div style="text-align: center;">
+  <figure style="display: inline-block; text-align: center; margin-right: 10px;">
+    <img src="https://github.com/unitx/addon-media/blob/main/lifesteal/resulations.png" style="display: width="300" height="300" />
+  </figure>
+</div>
+
+This will enable extra code in the addon which will port code from the old system to the new system.
 
 ## Required experiments/files
 lifesteal v2.15 (experiments: none)
