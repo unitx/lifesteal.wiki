@@ -1,3 +1,19 @@
+# v2.16
+## Required experiments/files
+
+lifesteal v2.16 (file: player.json)
+
+## Changelog
+Fixed bug that could cause hearts to reset when rejoining a world.
+
+Internally overhauled gui system, and moved to lang files.
+
+Added /withdraw and /withdraw_gui commands. Old system removed.
+
+Added /settings command.
+
+Fixed logo error.
+
 # v2.15
 
 ## GAME BREAKING
