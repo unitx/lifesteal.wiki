@@ -1,3 +1,11 @@
+# Editing settings
+The settings can be edited by going to creative mode and getting the settings item. Right clicking the item will open a gui where you can edit settings.
+
+The same gui can be opened by running the following command in chat:
+```
+/lifesteal:settings
+```
+
 # Main settings
 These are the primary settings for lifesteal.
 
